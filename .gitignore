@@ -1,0 +1,14 @@
+node_modules
+.env
+dist
+.vscode
+.DS_Store
+npm-debug.log
+yarn-error.log
+```
+build
+coverage
+logs
+*.log
+pids
+*.pid
